@@ -1,0 +1,39 @@
+# R / RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj.user
+
+# renv
+renv/library/
+renv/python/
+renv/staging/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data & outputs (keep small & reproducible)
+data/raw/*
+!data/raw/README.md
+outputs/*
+!outputs/README.md
+
+# HTML maps
+*.html
+
+# Raster/vector intermediate products
+*.tif
+*.tiff
+*.gpkg
+*.shp
+*.dbf
+*.shx
+*.prj
+*.cpg
+
+# Large binaries
+*.zip
+*.tar
+*.gz
