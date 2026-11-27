@@ -1,8 +1,5 @@
 # Raw data
 
-The main dataset used by the workflow is committed in this repo as:
+No data file is needed: `scripts/mafragh_workflow.R` loads the `mafragh` dataset from the R package ade4 (`data(mafragh, package = "ade4")`).
 
-- `mafragh_geoloc_en.tsv`
-
-If you add additional private data (AOI polygons, rasters, etc.), place them here.
-Outputs are written to `outputs/` and should not be committed.
+The dataset is not redistributed in this repository. See the main README for its source and references.
